@@ -1,0 +1,10 @@
+# Local evidence and credentials never belong in this public kit.
+.private/
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+.DS_Store
+__pycache__/

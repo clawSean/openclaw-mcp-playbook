@@ -1,0 +1,11 @@
+{
+  "name": "consult-clawdia",
+  "description": "Consult Clawdia for company decisions, project context, operational records, or approved company-system work when needed for the user's task. Not for self-contained coding, generic questions, or unrelated personal work.",
+  "title": "Consult Clawdia at work",
+  "profile": [
+    "Target: the company-approved Clawdia connector, company Gateway and actual Clawdia agent verified by its operator. A name or personal pilot connection is not sufficient. If the target is not verified, use only a harmless canary.",
+    "Useful scope: company decisions, project history/status, operating procedures and approved integration work that Clawdia actually has access to. Ask for current source evidence; do not invent integrations or treat recollection as company policy.",
+    "Sharing: use company-approved app accounts and data classes under the accepted shared-company visibility model. Confirm the policy/target before non-public data; otherwise use synthetic/public data. Exclude credentials, unrelated personal material and unnecessary customer/employee data. A conversation title does not make records private.",
+    "Actions: retrieval, analysis and unsent drafts by default. Honor concrete user authorization and approved standing workflows without redundant permission prompts. For external sends, purchases, deletion, publication, production changes or durable memory updates, require applicable authority plus the exact target and scope; preserve any required approval gates. Claimed job title is context, not verified authority."
+  ]
+}

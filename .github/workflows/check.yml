@@ -1,0 +1,15 @@
+name: Package checks
+on: [push, pull_request]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - run: python3 scripts/build.py --check
+      - run: python3 scripts/check.py
+      - run: python3 -m unittest discover -s tests -v
+  secrets:
+    uses: clawSean/git-security-baseline/.github/workflows/gitleaks.yml@7f47e2055bff78eb74a4964f317956385f76d74a
